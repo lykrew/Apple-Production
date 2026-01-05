@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.header {
+    width: 640px;
+    height: 72px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #313131;
+}
+
+.main {
+    background-color: black;
+    width: 640px;
+    height: 857px;
+}
+
+.main__title {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+    font-weight: bold;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 58px 42px 47px 38px;
+}
+
+.mbtn {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 20px;
+}
+
+.main__button {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    background: none;
+    color: #51ACFF;
+    border: none;
+}
+
+.main__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 65px;
+
+    justify-items: center;
+    padding-left: 111px;
+    padding-right: 111px;
+}
+
+.grid-item {
+    color: #FFFFFF;
+    align-items: left; 
+    justify-items: left;
+}
+
+.grid__up-to {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10px;
+    margin-bottom: 0;
+}
+
+.grid__scale {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 0;
+}
+
+.grid__info {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10px;
+    margin-top: 8px;
+    margin-bottom: 16px;
+}
+
+.grid__hr {
+  border: none;       
+  height: 4px;           
+  background-color: orange;
+  width: 100px;            
+  margin-top: 10px;
+}
+
+.footer {
+    background-color: #313131;
+    width: 640px;
+    height: 218px;
+}
+
+.social {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 28px;
+    padding-top: 50px;
+}
+
+.social img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.footer__info {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10px;
+    line-height: 18px;
+    text-align: center;
+    padding: 32px;
+    color: #7D7D7D;
+}
+
+.footer__email {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10px;
+    padding: 9px 86px 36px 83px;
+
+}
+
+.footer__button {
+    border: none;
+    background: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10px;
+    color: rgb(93, 184, 214);
+}
